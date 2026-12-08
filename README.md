@@ -22,7 +22,7 @@ Four publicly accessible TTS systems synthesise the same 240 Urdu sentences, dra
 
 ## Synthetic audio
 
-The 960 synthetic clips (4 systems × 240 sentences) are on Hugging Face: **HF_DATASET_URL**. That dataset holds synthetic speech only. The natural reference recordings are not redistributed; obtain them from [FLEURS](https://huggingface.co/datasets/google/fleurs), UrduSpeech and [UrduSER](https://data.mendeley.com/datasets/jcpfjnk5c2/4) under their licences.
+The 960 synthetic clips (4 systems × 240 sentences) are on Hugging Face: [aliJafar/urdu-tts-domain-eval-audio](https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio). That dataset holds synthetic speech only. The natural reference recordings are not redistributed; obtain them from [FLEURS](https://huggingface.co/datasets/google/fleurs), UrduSpeech and [UrduSER](https://data.mendeley.com/datasets/jcpfjnk5c2/4) under their licences.
 
 ## Repository layout
 
