@@ -1,0 +1,13 @@
+# local secrets (never commit)
+.env
+*.env
+kaggle.json
+.gemini_env
+# audio and large artefacts live on Hugging Face, not in git
+*.wav
+*.flac
+*.mp3
+*.zip
+*.npz
+__pycache__/
+.ipynb_checkpoints/
