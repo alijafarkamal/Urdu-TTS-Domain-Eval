@@ -47,7 +47,7 @@ results/                    per-utterance results for all 960 pairs and 240 natu
 | `speaker_sim_per_file.csv` | ECAPA-TDNN and Resemblyzer cosine similarity to the reference |
 | `mcd_f0_per_file.csv` | MCD (dB), F0 RMSE (cents, raw and mean-normalised), voicing error |
 | `embeddings.npz` | ECAPA-TDNN and Resemblyzer embeddings of every clip (used for the EER check) |
-| `regenerated_or_excluded.csv` | the 152 clips regenerated during the audit, and why |
+| `regenerated_or_excluded.csv` | the 152 clips regenerated during data verification (missing, mismatched or unusable clips), and why |
 
 ## Reproducing the analysis
 
@@ -62,7 +62,7 @@ To rerun the evaluation itself, build a bundle containing `manifest_existing.csv
 
 - Edge and Gemini are cloud services whose models change over time. Gemini `gemini-2.5-flash-preview-tts` was a preview model.
 - The 60 Emotional-domain Gemini clips were generated with the prompt "Please read this text aloud in Urdu clearly: …" and the default voice, unlike the other domains.
-- One Gemini clip (`conv_46`) in the original pipeline was a placeholder of digital silence; it was regenerated (see `results/regenerated_or_excluded.csv`).
+- One Gemini clip (`conv_46`) was initially a placeholder of digital silence written when the API returned no audio; it was regenerated (see `results/regenerated_or_excluded.csv`).
 
 ## Citation
 

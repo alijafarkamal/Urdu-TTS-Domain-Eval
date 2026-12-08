@@ -50,7 +50,7 @@ def save_checked(r, synth, sr):
 def stage_regen():
     pip('git+https://github.com/huggingface/parler-tts.git')
     from transformers import AutoTokenizer, VitsModel
-    # MMS-TTS (Urdu, Perso-Arabic script) — same checkpoint as the original study
+    # MMS-TTS (Urdu, Perso-Arabic script) — same checkpoint as the generation notebooks
     mm = jobs[jobs.system == 'mmstts']
     if len(mm):
         tok = AutoTokenizer.from_pretrained('facebook/mms-tts-urd-script_arabic')
@@ -65,7 +65,7 @@ def stage_regen():
         mdl = ParlerTTSForConditionalGeneration.from_pretrained('ai4bharat/indic-parler-tts').to(dev).eval()
         tok = AutoTokenizer.from_pretrained('ai4bharat/indic-parler-tts')
         dtok = AutoTokenizer.from_pretrained(mdl.config.text_encoder._name_or_path)
-        # identical description and decoding settings to the original notebooks
+        # identical description and decoding settings to the generation notebooks
         DESC = ("Rohit's voice is clear and natural with a moderate speed and pitch. "
                 "The recording is of very high quality, with the speaker's voice sounding very close up "
                 "and no background noise.")
