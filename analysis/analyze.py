@@ -6,7 +6,6 @@ import numpy as np, pandas as pd
 from scipy import stats
 
 R, M = sys.argv[1], sys.argv[2]
-os.makedirs(M, exist_ok=True)
 rng = np.random.default_rng(0)
 SYS = ['edgetts', 'gemini', 'indic_parler', 'mmstts']
 SN = {'edgetts': 'Edge', 'gemini': 'Gemini', 'indic_parler': 'Indic Parler', 'mmstts': 'MMS', 'natural_reference': 'Natural ref.'}
@@ -114,7 +113,7 @@ if os.path.exists(f'{R}/utmos_per_file.csv'):
     U = dict(zip(u.file, u.utmos))
     syn = pairs.assign(utmos=pairs.syn.map(U))
     nat = pairs.drop_duplicates('item').assign(system='natural_reference', utmos=lambda d: d.ref.map(U))
-    out.append(table(syn, 'utmos', 'Predicted MOS (UTMOS strong learner, 1--5) for synthetic and natural speech (mean and 95\\% CI). Higher is better. UTMOS was trained on English ratings and is used here as an indicator of signal quality, not as a validated estimate of Urdu listeners\' judgements.', 'tab:utmos', 2, nat, lower_better=False))
+    out.append(table(syn, 'utmos', 'Predicted MOS (UTMOS strong learner, 1--5) for synthetic and natural speech (mean and 95\\% bootstrap CI). Higher is better. UTMOS was trained on English ratings and is used here as an indicator of signal quality, not as a validated estimate of Urdu listeners\' judgements.', 'tab:utmos', 2, nat, lower_better=False))
     fr = friedman(syn, 'utmos'); kw = kruskal(syn, 'utmos'); out.append(stat_text('UTMOS', fr, kw))
     K['utmos'] = {f'{d}|{s}': float(syn[(syn.domain == d) & (syn.system == s)].utmos.mean()) for d in DOM for s in SYS}
     K['utmos_nat'] = {d: float(nat[nat.domain == d].utmos.mean()) for d in DOM}
@@ -125,7 +124,7 @@ if os.path.exists(f'{R}/utmos_per_file.csv'):
 if os.path.exists(f'{R}/speaker_sim_per_file.csv'):
     sp = pd.read_csv(f'{R}/speaker_sim_per_file.csv')
     for enc, col in [('ECAPA-TDNN', 'ecapa_cos'), ('Resemblyzer', 'resemblyzer_cos')]:
-        out.append(table(sp, col, f'Cosine similarity between {enc} embeddings of each synthetic utterance and its natural reference (mean and 95\\% CI). No system was asked to imitate the reference speaker, so this describes how close each fixed voice is to each corpus voice; it is not a quality ranking.', f'tab:spk_{col}', 3, None, lower_better=False))
+        out.append(table(sp, col, f'Cosine similarity between {enc} embeddings of each synthetic utterance and its natural reference (mean and 95\\% bootstrap CI). No system was asked to imitate the reference speaker, so this describes how close each fixed voice is to each corpus voice; it is not a quality ranking.', f'tab:spk_{col}', 3, None, lower_better=False))
         K[col] = {f'{d}|{s}': float(sp[(sp.domain == d) & (sp.system == s)][col].mean()) for d in DOM for s in SYS}
     if os.path.exists(f'{R}/embeddings.npz'):
         z = np.load(f'{R}/embeddings.npz', allow_pickle=True); files = list(z['files'])
