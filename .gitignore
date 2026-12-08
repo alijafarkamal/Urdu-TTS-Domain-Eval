@@ -11,3 +11,5 @@ kaggle.json
 *.npz
 __pycache__/
 .ipynb_checkpoints/
+!results/embeddings.npz
+analysis/key_numbers.json

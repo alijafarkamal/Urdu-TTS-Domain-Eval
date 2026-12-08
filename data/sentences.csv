@@ -1,0 +1,242 @@
+item,domain,subset,emotion,text,source_corpus
+conv_00,Conversational,,,ویسے کیا ہم سب صرف جنک نہیں ہیں؟,UrduSpeech (CONV)
+conv_01,Conversational,,,آپ نے حقیقت میں ہمارا ایک بڑا مسئلہ حل کردیا۔,UrduSpeech (CONV)
+conv_02,Conversational,,,پھر ملتے ہیں۔,UrduSpeech (CONV)
+conv_03,Conversational,,,اس کے اوقات کیا ہیں؟,UrduSpeech (CONV)
+conv_04,Conversational,,,سر، میں ایسا عہدہ چاہتی ہوں جس میں مجھے سالانہ چھے سے سات لاکھ مل سکیں,UrduSpeech (CONV)
+conv_05,Conversational,,,علاوہ ازیں، ہندوستانی جغرافیہ ہمارے نصاب کا حصہ ہے اور آپ لوگ غالباً دنیا کی بہترین جگہوں کے بارے میں پڑھتے ہیں!,UrduSpeech (CONV)
+conv_06,Conversational,,,کیا آپ کے لیے یہ ٹھیک رہے گا؟,UrduSpeech (CONV)
+conv_07,Conversational,,,جی ہاں، وہ بہر حال مہیا کیا جائے گا۔,UrduSpeech (CONV)
+conv_08,Conversational,,,ہے نا! وہ تو زبردست تھا۔,UrduSpeech (CONV)
+conv_09,Conversational,,,اس نے کتنے سال تک کھیلا؟,UrduSpeech (CONV)
+conv_10,Conversational,,,یہ مندروں کا شہر ہے تو شاید آپ مجھے وہاں کے مندروں کے بارے میں کچھ بتائیں؟,UrduSpeech (CONV)
+conv_11,Conversational,,,متبادل کے طور پر، آپ ڈیبٹ یا کریڈٹ کارڈ کا استعمال کرتے ہوئے یونو پر رجسٹریشن کر سکتے ہیں۔,UrduSpeech (CONV)
+conv_12,Conversational,,,یہ پی ڈی ایف فارمیٹ میں جاری کیا جائے گا۔,UrduSpeech (CONV)
+conv_13,Conversational,,,میں آپ کی پریشانی کو سمجھتا ہوں۔,UrduSpeech (CONV)
+conv_14,Conversational,,,بالکل، مجھے جلدی نہیں ہے۔,UrduSpeech (CONV)
+conv_15,Conversational,,,اگر آپ کو کسی مدد کی ضرورت ہو تو مجھ سے رابطہ کریں۔,UrduSpeech (CONV)
+conv_16,Conversational,,,یہ میرے لیے خوشی کی بات ہے،  جناب۔,UrduSpeech (CONV)
+conv_17,Conversational,,,ہم آپ کے لیے کیا کر سکتے ہیں؟,UrduSpeech (CONV)
+conv_18,Conversational,,,ہاں، سر، میں تقریبا ہر چیز پر سے اپنی توجہ کھو رہا ہوں، اور میں بہت پریشان رہتا ہوں۔,UrduSpeech (CONV)
+conv_19,Conversational,,,یہاں تک کہ یہ بھی زیادہ نہیں ہے۔,UrduSpeech (CONV)
+conv_20,Conversational,,,براہ کرم مجھے بتائیے کہ آپ کس وقت دستیاب رہیں گے۔,UrduSpeech (CONV)
+conv_21,Conversational,,,ذاتی تفصیلات جیسے رابطے اور رہائش کی تفصیلات ویسے ڈیٹا میں پیش نہیں کی جاتیں۔,UrduSpeech (CONV)
+conv_22,Conversational,,,بی بی ایف ایس کی ماتحتی میں کتنے اسکول چلتے ہیں؟,UrduSpeech (CONV)
+conv_23,Conversational,,,براہ مہربانی بتائیے۔,UrduSpeech (CONV)
+conv_24,Conversational,,,میوزک اور ڈانس کا کیا؟,UrduSpeech (CONV)
+conv_25,Conversational,,,یہاں تک کہ میرے جسمانی عمل اور دماغی صحت اس وقت کافی بہتر تھے۔,UrduSpeech (CONV)
+conv_26,Conversational,,,کیا آپ میرے کچھ سوالات کا جواب دے سکتے ہیں؟,UrduSpeech (CONV)
+conv_27,Conversational,,,اس کی کون سی مختلف اقسام ہیں؟,UrduSpeech (CONV)
+conv_28,Conversational,,,تھراپی آپ کے لیے مددگار ثابت ہوگی۔,UrduSpeech (CONV)
+conv_29,Conversational,,,میں واقعی اس کی تعریف کرتا ہوں۔,UrduSpeech (CONV)
+conv_30,Conversational,,,جی ہاں، ہم کس طرح آپ کی مدد کر سکتے ہیں؟,UrduSpeech (CONV)
+conv_31,Conversational,,,میں نے سنا ہے کہ اس کا ڈیزائن منفرد ہے۔,UrduSpeech (CONV)
+conv_32,Conversational,,,براہ کرم مجھے بتائیے آپ کو کیا معلوم کرنا ہے۔,UrduSpeech (CONV)
+conv_33,Conversational,,,کیا یہ بات کرنے کا صحیح وقت ہے؟,UrduSpeech (CONV)
+conv_34,Conversational,,,بالکل! اب آپ کو اتنا کرنا ہے کہ آپ اسے لے کر بیٹھ جائیں اور سارے اسٹیپ فالو کریں اور اسے پورا کر دیں۔,UrduSpeech (CONV)
+conv_35,Conversational,,,اوہ، سمجھ رہا ہوں۔,UrduSpeech (CONV)
+conv_36,Conversational,,,یہ واقعی ایک تجربہ ہوتا ہے۔,UrduSpeech (CONV)
+conv_37,Conversational,,,دہرادون میں ہمارا سنٹر رائے پور روڈ، دہرادون پہ ہے۔,UrduSpeech (CONV)
+conv_38,Conversational,,,آئیے دیکھتے ہیں کہ حالات ٹھیک رہے تو میں اس بار یہ موقع نہیں گنواؤں گا۔,UrduSpeech (CONV)
+conv_39,Conversational,,,میں ویشنو دیوی مندر کی زیارت کے بارے میں کچھ معلومات چاہتی تھی۔,UrduSpeech (CONV)
+conv_40,Conversational,,,واقعی نہیں، شاید ہم مل کر گھوم سکتے ہیں۔,UrduSpeech (CONV)
+conv_41,Conversational,,,فن آرٹ آن لائن آرٹ کلاس کو فن پارے اور درسیات کے ماہرین نے تیار کیا ہے۔,UrduSpeech (CONV)
+conv_42,Conversational,,,کوئی شخص اپنے تفریحی مشغلوں سے دوسرے کون سے ہنر سیکھ سکتا ہے؟,UrduSpeech (CONV)
+conv_43,Conversational,,,گوا کی یہ تہہ دار میٹھی چیز ہندوستان کی علاقائی مٹھائیوں کی ملکہ ہے۔,UrduSpeech (CONV)
+conv_44,Conversational,,,جی ہاں، ضرور، میم۔,UrduSpeech (CONV)
+conv_45,Conversational,,,سر، تو آپ چاہتے ہیں کہ میں اعلان کروں یا بس انہیں شخصی طور پر بتا دوں؟,UrduSpeech (CONV)
+conv_46,Conversational,,,ارے کرش!,UrduSpeech (CONV)
+conv_47,Conversational,,,میں خود بھی سوچتا رہتا ہوں، کہ کیوں اتنا پریشان ہوتا ہوں۔,UrduSpeech (CONV)
+conv_48,Conversational,,,جی ایچ آئی نگر، فلاں فلاں اسٹریٹ، فلاں فلاں۔,UrduSpeech (CONV)
+conv_49,Conversational,,,ہر چیز کا الگ ذائقہ ہوتا۔,UrduSpeech (CONV)
+conv_50,Conversational,,,لہذا ہم جو بھی پڑھتے ہیں میں ان کی تصاویر اور کچھ وہ جگہیں جہاں میں ہو آیا ہوں یا فلموں میں دیکھ چکا ہوں انہیں ذہن میں لا کر جوڑنے کی کوشش کرتا ہوں۔,UrduSpeech (CONV)
+conv_51,Conversational,,,کیا حال ہے، یار؟,UrduSpeech (CONV)
+conv_52,Conversational,,,ایس بی آئی انٹرنیٹ بینکنگ فراہم کرتا ہے۔,UrduSpeech (CONV)
+conv_53,Conversational,,,مجھے بتاؤ، وویک، آپ کا مسئلہ کیا ہے؟,UrduSpeech (CONV)
+conv_54,Conversational,,,لیکن وہ مجھے شادی کر کے رخصت کرنے کے لیے بضد ہیں۔,UrduSpeech (CONV)
+conv_55,Conversational,,,ٹھیک ہے جناب۔,UrduSpeech (CONV)
+conv_56,Conversational,,,ٹھیک ہے۔ یہ کافی مہنگا ہے۔,UrduSpeech (CONV)
+conv_57,Conversational,,,میں نے فارم بھرے، پوسٹ کے ذریعے ڈی ڈی چیک بھیجے، سب کچھ کیا۔,UrduSpeech (CONV)
+conv_58,Conversational,,,سنجیدگی سے، یہ ضروری ہے کہ ہم دن میں کچھ جسمانی ورزش کریں۔,UrduSpeech (CONV)
+conv_59,Conversational,,,وہاں پر ساؤتھ انڈیا کے مسالا دوسا سے لے کر راجما چاول تک آئٹموں کی ایک وسیع رینج ہے۔,UrduSpeech (CONV)
+emot_00,Emotional,,غصہ,اور تم سارے شہر میں یہ ڈھنڈورا پیٹتی آ رہی ہو,UrduSER
+emot_01,Emotional,,غصہ,تم نہیں سمجھ رہی ہو تمہیں سمجھ نہیں آ رہی ہے,UrduSER
+emot_02,Emotional,,غصہ,نکلو یہاں سے باہر، چلو جاؤ,UrduSER
+emot_03,Emotional,,غصہ,بکواس کر رہے ہو تم,UrduSER
+emot_04,Emotional,,غصہ,اگر اسے بات کرنے کی تمیز نہیں ہے تو اسے اس گھر میں بھی رہنے کی کوئی ضرورت نہیں ہے,UrduSER
+emot_05,Emotional,,غصہ,احسان کے گھر میں پینٹ کا کام مکمل نہیں ہوا ابھی تک اور تم کہہ رہے ہو کہ میں نے سارے کام کر دیے ہیں,UrduSER
+emot_06,Emotional,,غصہ,زبیر بس بس، چلو یہاں سے,UrduSER
+emot_07,Emotional,,غصہ,بس بس میں آ گیا ہوں نا مرتسم خان، مجھ سے بات کرو,UrduSER
+emot_08,Emotional,,غصہ,میں نے دوستی کا ہاتھ بڑھایا تو ہاتھ تھام لیا اس نے,UrduSER
+emot_09,Emotional,,غصہ,میری اجازت کے بغیر میری زمینوں میں گھسے اور میرے ہی بندوں کو پکڑ کے لے گئے تم,UrduSER
+emot_10,Emotional,,خوف,یہ تو تم سمجھتی ہو یہ تو ہمیں اپنا دشمن سمجھتے ہیں اور ہمارے خلاف ایف ائی ار کٹوانے جا رہی ہے,UrduSER
+emot_11,Emotional,,خوف,جو بھی ہے منت تم اس معاملے میں نہیں بولو گی,UrduSER
+emot_12,Emotional,,خوف,جو بات کروں گا میں کروں گا مجھے پتہ ہے اس گھر کی عزت کو کیسے بچانا ہے,UrduSER
+emot_13,Emotional,,خوف,اس وقت میرا مسئلہ عزت ہے جس سے مجھے بچانا ہے,UrduSER
+emot_14,Emotional,,خوف,تم سے کس نے کہا تھا ٹریٹمنٹ کے لیے,UrduSER
+emot_15,Emotional,,خوف,اس سارے قصے میں ہمیں الزام دینا ہمارے ساتھ سراسر زیادتی ہے,UrduSER
+emot_16,Emotional,,خوف,اب میڈیا میں کیس اچھلے گا اخباروں میں ائے گا پھر عدالتوں کے چکر لگیں گ,UrduSER
+emot_17,Emotional,,خوف,تو تمہیں کیا لگتا ہے اس نے تمہارا نام گواہ کے طور پر لیا ہے,UrduSER
+emot_18,Emotional,,خوف,فوجی دروازہ کھولو فوجی ہمارا بھائی مر گیا ہے,UrduSER
+emot_19,Emotional,,خوف,ہاں نہیں میں نے تو نہیں کیا ہی ہے دیکھ لو تم,UrduSER
+emot_20,Emotional,,بوریت,بس ابھی صرف اس کیس کو سنبھالو,UrduSER
+emot_21,Emotional,,بوریت,وہ کہہ رہا تھا اگر تم واپس انا چاہو تو ایسا ہو سکتا ہے,UrduSER
+emot_22,Emotional,,بوریت,شایان بہت اذیت سے گزرا ہے,UrduSER
+emot_23,Emotional,,بوریت,ایسے فضول باتیں کرتا رہتا ہے,UrduSER
+emot_24,Emotional,,بوریت,تو میں تو میری بھی کوئی فکر نہیں ہے,UrduSER
+emot_25,Emotional,,بوریت,میں نے غلط نہیں کیا خالہ,UrduSER
+emot_26,Emotional,,بوریت,فکر ہے تو صرف دل مہر کی,UrduSER
+emot_27,Emotional,,بوریت,بغیر ملے ہی جا رہی تھی,UrduSER
+emot_28,Emotional,,بوریت,تم نے اس سے کہا ہے  ائندہ یہاں نہیں اؤں گی,UrduSER
+emot_29,Emotional,,بوریت,اپ نے سنا نہیں تھا اس نے کیا کہا تھا,UrduSER
+emot_30,Emotional,,ناگواری,نہیں مان رہا نا وہ بڈھا گھر ا کر اس نے کافی ہنگامہ کیا ہے,UrduSER
+emot_31,Emotional,,ناگواری,دیے تو تھے پیسے اس کا بل الگ ہوگا,UrduSER
+emot_32,Emotional,,ناگواری,میں نہیں چاہتا میرا پیٹ خراب ہو جائے یہ لو,UrduSER
+emot_33,Emotional,,ناگواری,اچھا بس ٹھیک ہے زیادہ غصہ کرنے کی ضرورت نہیں ہے,UrduSER
+emot_34,Emotional,,ناگواری,جب ایف ائی ار کٹ رہی تھی اس وقت کہاں تھی تم,UrduSER
+emot_35,Emotional,,ناگواری,تم فکر نہیں کرو دیکھ لوں گا اسے بھی,UrduSER
+emot_36,Emotional,,ناگواری,اوپر جاؤ جا کر شایان کی بیوی کو بلا کر لاؤ,UrduSER
+emot_37,Emotional,,ناگواری,اتنی محبت اتنا پیار اتنا عیش و ارام کس چیز کی کمی تھی,UrduSER
+emot_38,Emotional,,ناگواری,کم از کم  اج میں ضمیر کی عدالت میں سرخرو ہو گیا کہ میں نے تمہیں ایک لاسٹ چانس دیا,UrduSER
+emot_39,Emotional,,ناگواری,تمہاری  یہ ہٹ دھرمی یہ انداز مجھے اور میرے گھر کو قبول نہیں ہے,UrduSER
+emot_40,Emotional,,خوشی,کھانا تو وہ ایسا زبردست بناتا ہے,UrduSER
+emot_41,Emotional,,خوشی,انگلیاں چاٹتی رہ جاؤ,UrduSER
+emot_42,Emotional,,خوشی,کیا بات کر دی تم نے ابھی لایا,UrduSER
+emot_43,Emotional,,خوشی,ہاں ہاں یہی تو,UrduSER
+emot_44,Emotional,,خوشی,یہ ساری باتیں تمہیں کیسے بتاتا,UrduSER
+emot_45,Emotional,,خوشی,ہائے شکر ہے اس کا مطلب ہے نہیں بتایا,UrduSER
+emot_46,Emotional,,خوشی,ہاں ہاں تبسم کیسی ہو تم,UrduSER
+emot_47,Emotional,,خوشی,ہم لوگ کہیں باہر گھومنے چلتے ہیں,UrduSER
+emot_48,Emotional,,خوشی,زبردست ہو گیا ہے کام,UrduSER
+emot_49,Emotional,,خوشی,جواب مجھے پتہ چل گیا ہے,UrduSER
+emot_50,Emotional,,افسردہ,ٹھیک ہے حادثہ بہت بڑا ہے لیکن,UrduSER
+emot_51,Emotional,,افسردہ,جب تک نایاب کا علاج چل رہا ہے کہاں اپ کو پریشان ہوتے پھریں گے بسو اور رکشوں کے چکر میں,UrduSER
+emot_52,Emotional,,افسردہ,ہاسپٹل سے فون ایا تھا وجی کا نایاب کی ڈیتھ ہو گئی ہے,UrduSER
+emot_53,Emotional,,افسردہ,زفرا تم اتنا سٹریس مت لو ابھی تمہیں وہاں جانا ہے,UrduSER
+emot_54,Emotional,,افسردہ,ہاں میرے خیال میں مناسب رہے گا یہ مہینہ,UrduSER
+emot_55,Emotional,,افسردہ,ہاں  بعض دفعہ ایسی غلطیاں ہو جاتی ہیں جنہیں مانتے ہوئے شرم اتی ہے,UrduSER
+emot_56,Emotional,,افسردہ,ہم سے خدا حافظ کر کے ایئرپورٹ کے لیے نکلی تھی لیکن سیدھا تھانے چلی گئی,UrduSER
+emot_57,Emotional,,افسردہ,اج جا کر اس نے وجی کے خلاف ایف ائی ار کٹوائی,UrduSER
+emot_58,Emotional,,افسردہ,پولیس ہمارے گھر ائی شاید ہمارے ڈرائنگ روم میں,UrduSER
+emot_59,Emotional,,افسردہ,سب کے سامنے وجی کو ہتھکڑی لگا کر اریسٹ کر کے لے گئے,UrduSER
+form_fleurs_00,Formal,fleurs,,تلوار بازی کا جدید کھیل یونیورسٹی میں پڑھنے والے طلبہ سے لے کر پیشہ ور اور اولمپک کے مقابلوں تک کافی سطحوں پر کھیلا جاتا ہے,FLEURS (ur_pk)
+form_fleurs_01,Formal,fleurs,,رضاعی نگہداشت کا مقصد ان تمام ضروریات کی تکمیل ہے جو اس گھر موجود نہیں تھے جہاں سے انہیں لایا گیا تھا,FLEURS (ur_pk)
+form_fleurs_02,Formal,fleurs,,پیٹھ پر سامان لاد کر برف پر پھسلنا اس عمل کو بیک کنٹری اسکی اسکی ٹورنگ یا اسکی ہائیکنگ بھی کہتے ہیں,FLEURS (ur_pk)
+form_fleurs_03,Formal,fleurs,,انسان ہزاروں برسوں سے بڑی بینائی کے لئے چشمے بناتے رہے ہیں اور اسے استعمال کرتے رہے ہیں,FLEURS (ur_pk)
+form_fleurs_04,Formal,fleurs,,تمہارا پاسپورٹ سفر کی تاریخوں سے 6 ماہ بعد تک صالح رہنا چاہئے اپنے قیام کی مدت ثابت کرنے کے دونوں طرف کے سفر کا یا روانگی کا ٹکٹ درکار ہے,FLEURS (ur_pk)
+form_fleurs_05,Formal,fleurs,,یہ نظریہ اس دعوی کی تردید کرتا ہے کہ چاند مکمل طور پر ارضیاتی سرگرمی سے محروم ہے,FLEURS (ur_pk)
+form_fleurs_06,Formal,fleurs,,خون کے بہاؤ کو جاری رکھنے کے ساتھ-ساتھ مطمئن رکھنے کیلئے جسم کے ذریعہ عصبی حرکات بھیج کر عصبی نظام حیاتیات کو برقرار رکھتا ہے,FLEURS (ur_pk)
+form_fleurs_07,Formal,fleurs,,ڈاؤن ہل سنو اسپورٹس جس میں اسکیئنگ اور اسنوبورڈنگ شامل ہیں وہ مقبول ترین کھیل ہیں جس میں کھلاڑی برف سے ڈھکی چٹانوں پر اسکیز یا اپنے پیر میں اسنوبورڈ لگا کر نیچے کی طرف پھسلتے ہیں,FLEURS (ur_pk)
+form_fleurs_08,Formal,fleurs,,لونو میں 160-120 کیوبک میٹر ایندھن تھا جب یہ خراب ہو گیا اور تیز ہوا اور لہروں نے اس کو ساحل پر بنی روکاٹ میں دھکیل دیا,FLEURS (ur_pk)
+form_fleurs_09,Formal,fleurs,,بہت سی عمارتیں دیکھنے کے لحاظ سےکافی خوبصورت ہیں اور کسی بلند عمارت سے یا کسی بہترین جگہ پر موجود کھڑکی سے اس کا نظارہ قابل دید ہوتا ہے,FLEURS (ur_pk)
+form_fleurs_10,Formal,fleurs,,اس کی باقیات سے بیشتر جزیروں میں بارش ہوئی ہے حالانکہ ابھی تک اس سے کسی قسم کے نقصان یا سیلاب کی اطلاع نہیں ہے,FLEURS (ur_pk)
+form_fleurs_11,Formal,fleurs,,زیادہ تر ٹیلی ویژن لوگوں کو خوش کرنے کیلئے بنائے گئے ہیں,FLEURS (ur_pk)
+form_fleurs_12,Formal,fleurs,,اس کیس کو ورجینیا میں فائل کیا گیا کیوں کہ یہ سر بر آوردہ انٹرنیٹ سرویس پرووائڈ ر کمپنی اے او ایل کا مستقر ہے اور جس نے ان اتہامات کو شہ دی,FLEURS (ur_pk)
+form_fleurs_13,Formal,fleurs,,وہ دن میں اردگرد کی سطح کی نسبت زیادہ ٹھنڈے اور رات میں زیادہ گرم ہوتے ہیں,FLEURS (ur_pk)
+form_fleurs_14,Formal,fleurs,,u.s. کے مطابق اسے ایک پوشیدہ ذریعے سے معلومات موصول ہوئی ہیں جو خاص طور پر ایتھوپیا اور کینیا میں نمایاں علاقوں کو تباہ کرنے کے لیے خودکش بمباروں کو استعمال کرنے کی نشاندہی کرتی ہیں,FLEURS (ur_pk)
+form_fleurs_15,Formal,fleurs,,سردست کربی میکسلو قلعہ ایک حقیقی قلعے سے زیادہ ایک مضبوط گھر کی حیثیت رکھتا ہے,FLEURS (ur_pk)
+form_fleurs_16,Formal,fleurs,,اب جاپان کے لئے جاپان ایک جزیروں پر مُشتمل ملک تھا بالکل برطانیہ کی طرح,FLEURS (ur_pk)
+form_fleurs_17,Formal,fleurs,,اپنے عروج پر، سرطانی طوفان گونو، جسے مالدیپ کی زبان میں کھجور کے پتوں کے تھیلے کا نام دیا گیا ہے، ہوائیں 240 کلومیٹر فی گھنٹہ 149 میل فی گھنٹہ کی رفتار سے پہنچ گئیں۔,FLEURS (ur_pk)
+form_fleurs_18,Formal,fleurs,,مینار کا سب سے اوپر حصہ خاص اور مقدس مقام تھا خدا کے لیے,FLEURS (ur_pk)
+form_fleurs_19,Formal,fleurs,,آج سویرے ہوائؤں کی رفتار تقریباً 83 کلومیٹر فی گھنٹہ تھی اور امید تھی کہ کم ہو جائے گی,FLEURS (ur_pk)
+form_fleurs_20,Formal,fleurs,,نیچے سے یہ بہت دشوار دکھائی دیتا ہے اور یہ ڈھلانی اور چڑھا ئی میں دشوار ہے لیکن اکثر تندرست لوگ اس پر 45 منٹ میں میں چڑھ سکتے ہیں,FLEURS (ur_pk)
+form_fleurs_21,Formal,fleurs,,میں خوش ہوں کہ ایسے لوگ موجود ہیں جو میری حمایت پر آمادہ ہیں,FLEURS (ur_pk)
+form_fleurs_22,Formal,fleurs,,سات پوائنٹس کے ساتھ پچھڑتے ہوئے، 2،243 کے ساتھ جانسن دوسرے نمبر پر ہے۔,FLEURS (ur_pk)
+form_fleurs_23,Formal,fleurs,,کچھ ممالک میں پہلی بار جرم سرزد کرنے والوں کیلئے بھی نہایت ظالمانہ سزا موجود ہے ان میں 10 سالوں تک جیل یا موت کی سزا شامل ہے,FLEURS (ur_pk)
+form_fleurs_24,Formal,fleurs,,انیسویں اور بیسویں صدی کے دوران ایک طویل عرصے تک یہ سمجھا جاتا رہا کہ نیوزی لینڈ کے پہلے باشندے ماوری لوگ تھے جو ماوس نامی بڑے پرندے شکار کرتے تھے,FLEURS (ur_pk)
+form_fleurs_25,Formal,fleurs,,اس کا مطلب ہے کہ آپ کچھ دنوں کے لیے دن کے مکمل حصے میں تاریخی شہر کا دورہ کر سکتے ہیں اور رات میں واپس آ کر جہاز پر سو سکتے ہیں,FLEURS (ur_pk)
+form_fleurs_26,Formal,fleurs,,سب سے پہلے بجلی ٹھیک کرنے کے لئے سوئچ کو بند کرنے یا کیبل منقطع کرنے کی ضرورت ہے,FLEURS (ur_pk)
+form_fleurs_27,Formal,fleurs,,1995ء میں اسے پارٹیزن کی تاریخ میں بہترین کھلاڑی قرار دیا گیا,FLEURS (ur_pk)
+form_fleurs_28,Formal,fleurs,,ہوا اور لہروں کے ذریعہ فضا میں اڑانے والے متآثرہ پانی کا سانس لینے سے انسان متاثر ہوسکتے ہیں,FLEURS (ur_pk)
+form_fleurs_29,Formal,fleurs,,اکثر و بیشتر طعن و تشنیع کا شکار قاعدہ ثلاثی کسی تصویر میں نظم و ضبط کو برقرار رکھتے ہوئے حرکیت پیدا کرنے کے لئے واحد ہدایت کا کام کرتا ہے,FLEURS (ur_pk)
+form_wiki_00,Formal,wiki,,جینوم کی مدد سے افزائش نسل کے طریقوں کا استعمال کرتے ہوئے ان کی ٹیم نے چنے کی مضبوط قسمیں تیار کی ہیں، جن میں قحط مزاحم قسم بھی شامل ہے۔,UrduSpeech (WIKI)
+form_wiki_01,Formal,wiki,,غزوۂ اُحد کے بعد فتحِ مکہ تک جس قدر غزوات ہوئے، حضرت طلحہ بن عُبَیدُ اللہ رضی اللہ تعالیٰ عنہ سب میں نمایاں طور پر شریک رہے، بیعتِ رضوان کے وقت بھی موجود تھے اور شرفِ بیعت سے مُشَرَّف ہوئے۔,UrduSpeech (WIKI)
+form_wiki_02,Formal,wiki,,اجناس کی بڑھتی ہوئی قیمتیں، بے روزگاری، اقتصادی جمود اور خوراک کے بحران پر عام ناراضگی کی وجہ سے کانگریس پارٹی کی لوک سبھا میں انتخابات کے بعد اکثریت کم ہو گئی۔,UrduSpeech (WIKI)
+form_wiki_03,Formal,wiki,,بلیک آؤٹ کے دوران سائٹ پر جانے والے صارفین کو ایک پیغام نظر آئے گا جس میں ان سے اپنے نمائندوں اور سینیٹروں کو ای میل کرنے کی ہدایت دی جائے گی۔,UrduSpeech (WIKI)
+form_wiki_04,Formal,wiki,,مرزا ابو الفضل حاجی علی شیرازی کے پڑ پوتے تھے۔ سنہ عیسوی اٹھارہ سو پینسٹھ میں پیدا ہوئے۔,UrduSpeech (WIKI)
+form_wiki_05,Formal,wiki,,آخر کار بھوت بھی کھڑکھڑاہٹ کے ساتھ ختم ہو جاتا ہے۔,UrduSpeech (WIKI)
+form_wiki_06,Formal,wiki,,بنگلورو کے بانی کیمپے گوڈا نے سولہویں صدی عیسوی میں تزئین و آرائش کی، مندر گاوی گنگادھریشور ایک فن تعمیر کا عجوبہ ہے جو یقین والوں کو اپنی طرف متوجہ کرتا ہے۔,UrduSpeech (WIKI)
+form_wiki_07,Formal,wiki,,سری وینکٹیشورا نیشنل پارک بھارت کے آندھرا پردیش میں ایک قومی پارک اور حَياتی کُرّہ ہے۔,UrduSpeech (WIKI)
+form_wiki_08,Formal,wiki,,کشیارا کو دریائے کالنی کے نام سے بھی جانا جاتا ہے جب اس کے ساتھ سورما سے آنے والی ایک بڑی شاخ شاخی نہر شامل ہو جاتی ہے.,UrduSpeech (WIKI)
+form_wiki_09,Formal,wiki,,شائستہ خان نے علاقے سے پرتگالی اور اراکانی قزاقوں کا خاتمہ کیا، اور سولہ سو چھیاسٹھ  میں اراکانی بادشاہ سَندا تھدھمّا سے چٹاگانگ کی بندرگاہ کو دوبارہ حاصل کر لیا۔,UrduSpeech (WIKI)
+form_wiki_10,Formal,wiki,,ایکالینن کا مرکز جھیل کُروس یروی کے کنارے ہے جو ہائی وے تین ای بارہ کے کنارے پر ہے اور خوبصورت جھیل شمار ہوتی ہے۔,UrduSpeech (WIKI)
+form_wiki_11,Formal,wiki,,حضرت ابو درداء رضی اللہ تعالیٰ عنہ کا شمار علمائے اصحاب میں ہے، صحابۂ کرام ان کو نگاہِ عظمت سے دیکھتے تھے۔,UrduSpeech (WIKI)
+form_wiki_12,Formal,wiki,,شہدائے ھفت تیر میٹرو اسٹیشن,UrduSpeech (WIKI)
+form_wiki_13,Formal,wiki,,کالج کیمپس کے قریب کفایتی تھرفٹ اسٹوروں میں ہمیشہ نامور برانڈ کے کپڑوں کا ذخیرہ ہوتا ہے۔,UrduSpeech (WIKI)
+form_wiki_14,Formal,wiki,,ہرش اور پُلکیشن کے درمیان جنگ کی تاریخ پر جدید محققین نے اختلاف کیا ہے۔,UrduSpeech (WIKI)
+form_wiki_15,Formal,wiki,,آشوب چشم کی شناخت آنکھ کی جھلی کی سوزش سے ہوتی ہے، جو جلن اور سرخ پن سے ظاہر ہوتی ہے۔,UrduSpeech (WIKI)
+form_wiki_16,Formal,wiki,,اس رکاوٹ سے نمٹنے کے لیے، حکومت ہند جی او آئی نے ستمبر انیسو چوسٹھ میں ایک اعلیٰ سطحی کمیٹی کا تقرر کیا تھا.,UrduSpeech (WIKI)
+form_wiki_17,Formal,wiki,,کنڑ ادب کے تین جواہر آدی کَوی پمپا، سری پونّا اور رنّا اسی دور سے تعلق رکھتے تھے۔,UrduSpeech (WIKI)
+form_wiki_18,Formal,wiki,,قرآن مجید اسلام کا اصل الاصول ہے، اس کے جمع کرنے کا فخر جس مقدس انسان کو حاصل ہوا وہ حضرت زید بن ثابت رضی اللہ عنہ انصاری کاتِبُ الْوَحْی ہیں۔,UrduSpeech (WIKI)
+form_wiki_19,Formal,wiki,,اس مسلئہ سے بآسانی یہ کلیہ اخذ کیا جا سکتا ہے۔,UrduSpeech (WIKI)
+form_wiki_20,Formal,wiki,,ایسا لگتا ہے کہ یہ نام میدانی ہاکی کی فرانسیسی اصطلاح لی جیو ڈی لا کراس سے نکلا ہے۔,UrduSpeech (WIKI)
+form_wiki_21,Formal,wiki,,خشک سالی بھی نہیں سردی ہی پڑتی ہے اور كسان ان ركاوٹوں اور نقصانات سے اس طرح نمٹتے ہیں۔,UrduSpeech (WIKI)
+form_wiki_22,Formal,wiki,,مکندرا ہلز نیشنل پارک کوہِسْتانی ہے اور اس میں مختلف قسم کے پودے، درخت اور جانور ہیں۔,UrduSpeech (WIKI)
+form_wiki_23,Formal,wiki,,گھریلو طور پر ہندوستان کا زیادہ تر انحصار بنگالی مصنوعات جیسے چاول، ریشم اور روئی کے کپڑے پر تھا۔,UrduSpeech (WIKI)
+form_wiki_24,Formal,wiki,,فلائیٹ لیفٹیننٹ غلام مرتضٰی ملک شہید ملک کالا خان، کہوٹہ، راولپنڈی میں ایک دینی مسلمان گھرانے میں پیدا ہوئے۔,UrduSpeech (WIKI)
+form_wiki_25,Formal,wiki,,اتّر پردیش ہریانہ گجرات بہار مہاراشٹر,UrduSpeech (WIKI)
+form_wiki_26,Formal,wiki,,جَبہَۃُ الاَکْراد شام کی خانہ جنگی میں شامل ایک کرد گروہ ہے۔,UrduSpeech (WIKI)
+form_wiki_27,Formal,wiki,,زؤچوان کاؤنٹی لاطینی چین کا ایک عوامی جمہوریہ چین کی کاؤنٹیاں جو جنژونگ میں واقع ہے.,UrduSpeech (WIKI)
+form_wiki_28,Formal,wiki,,عبد الالہ بن علی عربی عبد الإلہ شاہ حجاز علی بن حسین کا بیٹا شاہ غازی کا چچا زاد بھائی اور بردار نسبتی تھا.,UrduSpeech (WIKI)
+form_wiki_29,Formal,wiki,,سنہ دو ہزار نو عیسوی میں انہیں اسلام آباد سے گرفتار کیا گیا تھا کیونکہ وہ عدلیہ کی آزادی کے حق میں چلنے والی تحریک کا حصہ تھیں۔,UrduSpeech (WIKI)
+lite_00,Literary_storytelling,,,غرض بہتری خاک چھانی لیکن اُس گوہر نایاب کی نشانی نہ پائی۔,UrduSpeech (BOOK)
+lite_01,Literary_storytelling,,,میں اپنے دل کو ہر چند سنبھالتی پر اس کافر کی صورت جی میں ایسی کھپ گئی تھی، یہی جی چاہتا کہ مارے پیار کے اسے کلیجے میں ڈال رکھوں اور اپنی آنکھوں سے ایک پل جدا نہ کروں۔,UrduSpeech (BOOK)
+lite_02,Literary_storytelling,,,یا یہ طلسم ہے کہ اگر پھٹکری اور گندھک کو چراغ میں بتی کے آس پاس چھڑک دیجیے، تو کیسی ہی ہوا چلے، چراغ گل نہ ہوگا۔,UrduSpeech (BOOK)
+lite_03,Literary_storytelling,,,جب یہ احوال ناامیدی کا سنا، ایسی بدحواس ہو گئی گویا مجھ پر قیامت ٹوٹی۔,UrduSpeech (BOOK)
+lite_04,Literary_storytelling,,,راہ میں جو کچھ مصیبتیں قسمت میں لکھی تھیں، کینچتا ہوا اس بادشاہ زادی کی ملاقات کے بھروسے، خدا کے فضل سے یہاں تک پہنچا، اور خوش نصیبی سے تمہاری خدمت میں مشرف ہوا۔,UrduSpeech (BOOK)
+lite_05,Literary_storytelling,,,تونے مجھے نہال کیا، لیکن مردوں کو خدا نے کمانے کے لیے بنایا ہے، گھر میں بیٹھے رہنا ان کو لازم نہیں۔,UrduSpeech (BOOK)
+lite_06,Literary_storytelling,,,اُس مرد آدمی نے کہا، یہ وہی کم بخت بد نصیب ہے جو حضور کی خفلی اور عطاآب میں پڑا تھا۔,UrduSpeech (BOOK)
+lite_07,Literary_storytelling,,,تم سخاوت کا بوجھ نہیں اٹھا سکتے۔,UrduSpeech (BOOK)
+lite_08,Literary_storytelling,,,آگے چوکی پر ڈونگے کٹورے، بمعِ تھالی، سریوش، دھرے برف کے آب خورے لگ رہے ہیں اور شورے کی صراحیاں ہل رہی ہیں۔,UrduSpeech (BOOK)
+lite_09,Literary_storytelling,,,"آدمان باتوں سے سوائے اُس خوج کے اور دودائیوں کے (جنھوں نے مجھے دودھ پلا کر پالا تھا) چوتھا آدمی
+ کوئی واقف نہیں تھا۔",UrduSpeech (BOOK)
+lite_10,Literary_storytelling,,,دیر نہ کیجیے، سچ ہے معشوق بن کر کچھ اچھا نہیں لگتا۔,UrduSpeech (BOOK)
+lite_11,Literary_storytelling,,,جس کی یہ قدرت اور سکت ہو، سکی حمد و ثنا میں زبان انسان کی گویا گونگی ہے، کہیے تو کیا کہیے، بہتر یو ہے کہ جس بات میں دم نہ مار سکے، چُپکا ہو رہے۔,UrduSpeech (BOOK)
+lite_12,Literary_storytelling,,,نظر کی مجال نہ تھی جو اس کے جمال پر ٹھہرے۔,UrduSpeech (BOOK)
+lite_13,Literary_storytelling,,,یہ کہہ کر اسی بے ہوشی کے عالم میں دوپٹے کا آنچل منہ پر لے لیا۔,UrduSpeech (BOOK)
+lite_14,Literary_storytelling,,,موافقِ قدر و منزلت کے ہر ایک کو سر فرازی ہوئی۔,UrduSpeech (BOOK)
+lite_15,Literary_storytelling,,,میں نے بہت منت کی اور ہاتھ جوڑ کر کہا، تمہاری تشفی دینے سے میری بھی زندگی ہوئی، نہیں تو سوائے مرنے کے کچھ سوجھتا نہ تھا، خدا تمہیں سلامت رکھے۔,UrduSpeech (BOOK)
+lite_16,Literary_storytelling,,,بھلا ایک زخم اور بھی لگا، میں نے اپنا تیرا انصاف خدا کو سونپا۔,UrduSpeech (BOOK)
+lite_17,Literary_storytelling,,,میں جان و دل سے اُسے چاہتی تھی، اُس کی بناوٹ کی باتوں کو مان لیا اور شرارت پر نظر نہ کی، بلکہ پھر دل داری سے پوچھا کہ کیا تجھ کو ایسی مشکل پیش آئی ہے کہ ابھی متفکر ہو رہا ہے؟,UrduSpeech (BOOK)
+lite_18,Literary_storytelling,,,"سن کر مسکرایا اور بولا ""مناسب ہے کہ صاحب بھی اپنا لباس بدل ڈالیں۔""",UrduSpeech (BOOK)
+lite_19,Literary_storytelling,,,دو ہیں طبیب آ کر جمع ہوئے۔,UrduSpeech (BOOK)
+lite_20,Literary_storytelling,,,غرض، قسمت کی خوبی اس ملک کی تھی، جوایسا حاکم تشریف لایا، جس کے قدم کے فیض سے ایک عالم نے آرام پایا۔,UrduSpeech (BOOK)
+lite_21,Literary_storytelling,,,اور پھر ایک بار گئی، عاجز کو یوں سر بلند کیا؟,UrduSpeech (BOOK)
+lite_22,Literary_storytelling,,,بارے خدا خدا کر کے صبح جب نزدیک ہوئی، مرغ بولا، آدمیوں کی آواز آنے لگی۔,UrduSpeech (BOOK)
+lite_23,Literary_storytelling,,,ندہڑک بول اٹھا کہ اب اِس طور کی زندگی کو دل نہیں چاہتا۔,UrduSpeech (BOOK)
+lite_24,Literary_storytelling,,,ساری رات دروازے گھروں کے بند نہ ہوتے اور دکانیں بازار کی کھلی رہتیں۔,UrduSpeech (BOOK)
+lite_25,Literary_storytelling,,,پس عبادت بھی اس روز کام نہ آئے گی۔,UrduSpeech (BOOK)
+lite_26,Literary_storytelling,,,اس کا عذاب میرے نام لکھا جائے گا۔,UrduSpeech (BOOK)
+lite_27,Literary_storytelling,,,فی الفور قلمدان آگے رکھ دیا۔,UrduSpeech (BOOK)
+lite_28,Literary_storytelling,,,سچ مچ یہ تماشا ہوا جیسے چودھویں رات کے چاند کو گرہن لگتا ہے۔,UrduSpeech (BOOK)
+lite_29,Literary_storytelling,,,نبضِ قارورہ دیکھ کر بہت غور کیا۔,UrduSpeech (BOOK)
+lite_30,Literary_storytelling,,,کیا جانیں یہ دیو ہیں یا غول بیابانی ہے ہیں کہ آدمی کی صورت بن کر باہم مل بیٹھے ہیں۔,UrduSpeech (BOOK)
+lite_31,Literary_storytelling,,,جب تھوڑی سی رات باقی رہی، بادشاہ زادی مردانہ لباس پہن کر اور پانچھو ہتھیار باندھ کر ایک ایک گھوڑے پر سوار ہوئی، اور دوسرے مرتبے پر میں مسلح ہو کر چڑھ بیٹھا، اور ایک طرف کی راہ لی۔,UrduSpeech (BOOK)
+lite_32,Literary_storytelling,,,حکم کرتے ہی تھوڑے دنوں میں ایسی نقب تیار ہوئی کہ جب سانجھ ہوتی تو چپکے ہی وہ خواجہ سر اس جوان کو اسی راہ سے لے آتا۔,UrduSpeech (BOOK)
+lite_33,Literary_storytelling,,,غرض جس کے گھر میں اتنی دولت اور ایک لڑکا ہو، اس کا لاڈ پیار کا کیا ٹھکانا ہے؟,UrduSpeech (BOOK)
+lite_34,Literary_storytelling,,,میرے طرف دھیان نہ کیا۔,UrduSpeech (BOOK)
+lite_35,Literary_storytelling,,,جب نو فل کے روبرو لے گئے تو اس نے یہ پوچھا کے اس کو کون پکڑ لایا؟,UrduSpeech (BOOK)
+lite_36,Literary_storytelling,,,ہمارے ہاتھ حاتم کا ہے؟ کوئی آوے گا اور بادشاہ روپے دلاوے گا؟,UrduSpeech (BOOK)
+lite_37,Literary_storytelling,,,پچھلے پہر ڈاکا آیا، جو کچھ مال و اسباب پایا لوٹ لیا، گہنے کے لالچ سے اس بی بی کو بھی گھائل کیا۔,UrduSpeech (BOOK)
+lite_38,Literary_storytelling,,,میں ابتدا سے کہتا ہوں، تا انتہا سنو!,UrduSpeech (BOOK)
+lite_39,Literary_storytelling,,,یہ دونوں کی باتیں حاتم نے سنیں، مروی ہے اور مروت سے بعید جانا کہ اپنے تائیں چھپائے اور جان کو بچائے اور ان دونوں بے چاروں کو مطلب تک نہ پہنچائے۔,UrduSpeech (BOOK)
+lite_40,Literary_storytelling,,,میں نے معلوم کیا کہ اس احمق نے بڑی خواہش سے اس کو لیا ہے۔,UrduSpeech (BOOK)
+lite_41,Literary_storytelling,,,سب آدمی اپنے اپنے عہدوں پر مستعد ہیں، باورچی خانے میں دے گے تھان تھنارھی ہے، آبدار خانے کی بھی تیاری ہے، کوری کوری ٹھلیاں روپے کی گھڑونچیوں پر صافیوں سے ڈھکی ہیں اور تجھروں سے ڈھکی رکھی ہیں۔,UrduSpeech (BOOK)
+lite_42,Literary_storytelling,,,میں حیران ہوا لیکن اپنا گھر جان کر قدم اندر رکھا۔,UrduSpeech (BOOK)
+lite_43,Literary_storytelling,,,تب انہوں نے فرمایا کہ مرتضیٰ رضی اللہ میرا نام ہے اور میرا یہی کام ہے کہ جس کو جو مشکل کٹھن پیش آوے تو میں اس کو آسان کر دوں۔,UrduSpeech (BOOK)
+lite_44,Literary_storytelling,,,طاقت بدن میں مطلق نہ رہی،اپاہج ہو کر اسی مسجد کی دیوار کے تلے جا پڑا کہ ایک روز وہی خواجہ سرا جمعے کی نماز پڑھنے آیا، میرے پاس سے ہو کر چلا، میں یہ شعر آہستگی سے پڑھ رہا تھا؛ اس دردِ دل سے موت ہو یا دل کو تاب ہو، قسمت میں جو لکھا ہوا ہے، وہی شتاب ہو۔ اگرچہ ظاہر میں صورت میری بالکل تبدیل ہو گئی تھی، چہرے کی یہ شکل بنی تھی کہ جن نے مجھے پہلے دیکھا تھا، وہ بھی نہ پہچان سکتا کہ یہ وہی آدمی ہے۔,UrduSpeech (BOOK)
+lite_45,Literary_storytelling,,,تو نے جان و مال سے میری خاطر کی اور جو کچھ اپنی بساط تھی، حاضر کی۔,UrduSpeech (BOOK)
+lite_46,Literary_storytelling,,,اس واسطے کہ آدمی کا دل خدا کا گھر ہے۔,UrduSpeech (BOOK)
+lite_47,Literary_storytelling,,,ہر ایک سے پوچھتا پھرتا تھا کہ اس شہر میں جراح کاری گر کون ہے اور کہاں رہتا ہے؟,UrduSpeech (BOOK)
+lite_48,Literary_storytelling,,,یہ کہاوت ہے۔,UrduSpeech (BOOK)
+lite_49,Literary_storytelling,,,فقیر اس کے دیکھنے سے ڈر گیا۔,UrduSpeech (BOOK)
+lite_50,Literary_storytelling,,,اندر سے گھوراکر بولے، اس وقت دروازہ کھولنے کا حکم نہیں، کیوں اتنی رات گئے تم آئے؟,UrduSpeech (BOOK)
+lite_51,Literary_storytelling,,,اتنے عرصے میں یہ سب تیاری کیوں کر ہوئی؟,UrduSpeech (BOOK)
+lite_52,Literary_storytelling,,,ہر دم اُس کی خاطر داری کرتی، آخر کو میری یہ حالت پہنچی کہ اگر ایک دم پیچھے ضروری کام کو میرے سامنے سے جاتا تو چین نہ آتا۔,UrduSpeech (BOOK)
+lite_53,Literary_storytelling,,,ہرچند انہوں نے میرے غائب ہونے کی کیفیت دور اندیشی اور مہر مادری سے چھپائی تھی کہ خدا جانے اس کا انجام کیا ہو، ابھی یہ رسوائی ظاہر کرنی خوب نہیں، میرے بدلے میرے عیبوں کو اپنے پیٹ میں رکھ چھوڑا تھا، لیکن میری تلاش میں تھیں۔,UrduSpeech (BOOK)
+lite_54,Literary_storytelling,,,چندے بیکاری گزری۔,UrduSpeech (BOOK)
+lite_55,Literary_storytelling,,,میں نے سارا احوال مول تول کا اور مہمانی کے بصد ہونے کا کہہ سنایا۔,UrduSpeech (BOOK)
+lite_56,Literary_storytelling,,,سوائے اِس بات کے زبان سے کچھ نہ نکلا، فی الحقیقت اب تو تقصیر ہوئی معاف کیجیے، پارے محلّی نے مہریان ہو کر اُس پری کے مکان کا نشان لگایا اور مجھے رخصت کیا،آپ اُن دونوں زخمیوں کے گھاؤں کے داغنے کی فکر میں رہا۔,UrduSpeech (BOOK)
+lite_57,Literary_storytelling,,,آدمی اناج کا کیڑا ہے۔,UrduSpeech (BOOK)
+lite_58,Literary_storytelling,,,تمام دن جیسے روزہ دار شام ہونے کا انتظار کھینچتا ہے، میں نے بھی دو روز ویسی ہی بے قراری میں کاٹا۔,UrduSpeech (BOOK)
+lite_59,Literary_storytelling,,,ایک روز ایک مصاحب دانانہ کہ خوب تواریخ دان اور جہاں دیدہ تھا، مذکور کیا کہ اگرچہ آدمی کی زندگی کا کچھ بھروسہ نہیں، لیکن اکثر وصف ایسے ہیں کہ ان کے سبب سے انسان کا نام قیامت تک زبانوں پر خوب چلا جائے گا۔,UrduSpeech (BOOK)
