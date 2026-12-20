@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use the sentences, audio, scores or code, please cite the paper below.
+title: Urdu TTS Domain Evaluation
+type: software
+authors: &authors
+  - {family-names: Jafar, given-names: Ali}
+  - {family-names: Sarmad, given-names: Amal}
+  - {family-names: Yousaf, given-names: Shifa}
+  - {family-names: Bashir, given-names: Maryam}
+license: MIT
+repository-code: https://github.com/alijafarkamal/Urdu-TTS-Domain-Eval
+url: https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio
+keywords: [Urdu, text-to-speech, speech synthesis, TTS evaluation, benchmark, low-resource languages]
+preferred-citation:
+  type: article
+  title: Domain-Specific Evaluation of Urdu Text-to-Speech Systems across Four Speech Domains
+  authors: *authors
+  year: 2026
+  journal: arXiv preprint arXiv:2608.02235
+  doi: 10.48550/arXiv.2608.02235
+  url: https://arxiv.org/abs/2608.02235

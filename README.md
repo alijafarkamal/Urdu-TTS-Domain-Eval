@@ -2,13 +2,61 @@
 
 [![dataset](https://img.shields.io/badge/dataset-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio)
 [![arXiv](https://img.shields.io/badge/arXiv-2608.02235-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.02235)
+[![Dataset downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FaliJafar%2Furdu-tts-domain-eval-audio%3Fexpand%255B%255D%3DdownloadsAllTime&query=%24.downloadsAllTime&label=dataset%20downloads&logo=huggingface&color=FFD21E)](https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](./LICENSE)
 
-**Ali Jafar, Amal Sarmad, Shifa Yousaf, and Maryam Bashir** FAST School of Computing, National University of Computer and Emerging Sciences (FAST-NUCES), Lahore, Pakistan
+An open benchmark of Urdu text-to-speech. Four systems (MMS-TTS, Indic Parler-TTS, Microsoft Edge TTS and Google Gemini TTS) read the same 240 sentences from four domains: Formal, Conversational, Literary/Storytelling and Emotional. This repository has the sentences, the generation and evaluation code, and the score of every clip.
 
-Code, sentence lists, and per-utterance results for the paper **"Domain-Specific Evaluation of Urdu Text-to-Speech Systems across Four Speech Domains"** (under review at ACM TALLIP; preprint on [arXiv:2608.02235](https://arxiv.org/abs/2608.02235)).
+The dataset passed 500 downloads on Hugging Face within two weeks of its release in December 2026.
 
-Four publicly accessible TTS systems synthesise the same 240 Urdu sentences, drawn from four domains, and are compared with several evaluation methods.
+**[Paper](https://arxiv.org/abs/2608.02235)** · **[Audio dataset](https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio)** · **[Results](#results)** · **[Quick start](#quick-start)** · **[Cite](#citation)**
+
+## What you can use it for
+
+- Compare a new Urdu TTS system with four existing ones on the same sentences.
+- Study how TTS quality changes between formal, conversational, literary and emotional text.
+- Test whether automatic measures (WER/CER, UTMOS, speaker similarity, MCD, F0 RMSE) are reliable for Urdu, using scores for natural recordings as the baseline.
+- Reuse the evaluation pipeline for another low-resource language.
+
+## Results
+
+Means over all 240 sentences. WER and CER use Whisper large-v3.
+
+| System | Access | WER ↓ | CER ↓ | UTMOS ↑ |
+|---|---|---:|---:|---:|
+| Microsoft Edge TTS | Commercial | **0.116** | **0.041** | 3.86 |
+| Google Gemini TTS | Commercial | 0.129 | 0.047 | **3.91** |
+| MMS-TTS | Open | 0.225 | 0.097 | 3.20 |
+| Indic Parler-TTS | Open | 0.230 | 0.139 | 3.80 |
+| *Natural recordings* | Reference | 0.167 | 0.077 | 3.24 |
+
+- The commercial systems were the most intelligible overall.
+- No system was equally good in every domain. Indic Parler-TTS had a CER of 0.196 on Literary text and 0.035 on Emotional text.
+- Emotional speech was the furthest from the natural recordings in MCD and F0 for all four systems.
+- Natural recordings often scored worse than synthetic speech, so these measures should be read against a natural-speech baseline. UTMOS was trained on English ratings and is not validated for Urdu.
+
+The paper has the per-domain tables, confidence intervals, significance tests and the listening test with 20 native Urdu listeners.
+
+## Quick start
+
+Load the 960 clips with their text and metadata:
+
+```python
+from datasets import load_dataset  # pip install "datasets[audio]"
+
+clips = load_dataset("aliJafar/urdu-tts-domain-eval-audio", split="train")
+gemini = clips.filter(lambda system: system == "gemini", input_columns="system")
+```
+
+Or read the per-clip scores without downloading any audio:
+
+```python
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/alijafarkamal/Urdu-TTS-Domain-Eval/main/results/wer_cer_per_file.csv"
+scores = pd.read_csv(url)
+print(scores.groupby(["asr", "system", "domain"])[["wer", "cer"]].mean())
+```
 
 ## Datasets
 
@@ -68,7 +116,8 @@ results/                     per-utterance results for all 960 pairs and 240 nat
 
 ```bash
 pip install pandas numpy scipy
-python analysis/analyze.py results/ /tmp/out_tex     # writes LaTeX tables and key_numbers.json
+mkdir -p /tmp/out_tex
+python analysis/analyze.py results/ /tmp/out_tex     # about 90 s; LaTeX tables in /tmp/out_tex/, key_numbers.json in analysis/
 ```
 
 To rerun the evaluation itself, build a bundle containing `manifest_existing.csv`, `regen_jobs.csv` and `audio/<system>/<item>.flac` (from the [Hugging Face dataset](https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio)), plus `audio/ref/<item>.flac` from the source corpora. Then run `eval/run_eval_main.py BUNDLE_DIR` on a GPU, or use `eval/kaggle/run_on_kaggle.sh`. All audio is resampled to 16 kHz before scoring.
@@ -81,6 +130,8 @@ To rerun the evaluation itself, build a bundle containing `manifest_existing.csv
 
 ## Citation
 
+If you use the sentences, audio, scores or code, please cite the paper. GitHub's "Cite this repository" button gives the same reference, from [`CITATION.cff`](./CITATION.cff).
+
 ```bibtex
 @article{jafar2026urdutts,
   title         = {Domain-Specific Evaluation of Urdu Text-to-Speech Systems across Four Speech Domains},
@@ -89,6 +140,7 @@ To rerun the evaluation itself, build a bundle containing `manifest_existing.csv
   year          = {2026},
   eprint        = {2608.02235},
   archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
   url           = {https://arxiv.org/abs/2608.02235},
   note          = {Under review at ACM Transactions on Asian and Low-Resource Language Information Processing}
 }
