@@ -13,7 +13,7 @@ LOG = open(OUT + '/log.txt', 'a')
 def log(*a):
     s = time.strftime('%H:%M:%S ') + ' '.join(map(str, a)); print(s, flush=True); LOG.write(s + '\n'); LOG.flush()
 SR = 16000; dev = 'cuda' if torch.cuda.is_available() else 'cpu'
-RC = glob.glob('/kaggle/input/**/rasa_style/refs.csv', recursive=True)[0]; BASE = os.path.dirname(RC)
+RC = glob.glob('/kaggle/input/**/refs.csv', recursive=True)[0]; BASE = os.path.dirname(RC)
 R = pd.read_csv(RC)
 PARLER = os.path.dirname(glob.glob('/kaggle/input/**/model.safetensors', recursive=True)[0])
 
